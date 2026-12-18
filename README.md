@@ -1,7 +1,7 @@
 # Global Health Systems AI: predicting UHC service coverage
 
-**Video demo (under 2 minutes):** [ADD YOUR VIDEO LINK HERE](ADD_LINK)
-**Live app:** https://uhc-coverage.streamlit.app (code: https://github.com/smrids/uhc-coverage-app)
+**Video demo:** [Watch on Google Drive](https://drive.google.com/file/d/1IGoq-8WFgNgQS64uukjtFhT5cvtoX2Sf/view?usp=share_link)  
+**Live app:** https://uhc-coverage.streamlit.app · **Code:** https://github.com/smrids/uhc-coverage-app
 
 A Streamlit app that estimates a country's **Universal Health Coverage (UHC) service coverage index** (0–100, WHO/World Bank) from six country indicators: GDP per capita, population, life expectancy, health spending (% of GDP), urban population (%) and hospital beds per 1,000. I trained and compared three machine-learning models (Ridge regression, random forest and gradient boosting) on 4,632 country-years (193 countries, 2000–2023).
 
@@ -49,6 +49,7 @@ The selected model is typically about 6 index points off for a country it has ne
 | Path | Contents |
 |---|---|
 | `app.py` | Streamlit app (prediction, model performance, data & caveats) |
+| `.streamlit/config.toml` | App color theme |
 | `src/data_pipeline.py` | Downloads indicators, removes aggregates, builds the panel and quality reports |
 | `src/modeling.py` | Features, country-grouped splits, model comparison, saved model |
 | `scripts/` | `download_data.py` and `train_model.py` |
