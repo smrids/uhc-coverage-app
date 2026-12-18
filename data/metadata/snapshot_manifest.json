@@ -1,0 +1,20 @@
+{
+  "fetched_at_utc": "2026-12-18T01:37:42.738317+00:00",
+  "api_base": "https://api.worldbank.org/v2",
+  "start_year": 2000,
+  "end_year": 2023,
+  "target": "SH_UHC_SCI",
+  "n_rows": 5208,
+  "n_countries": 217,
+  "target_rows": 4632,
+  "latest_target_year": 2023,
+  "indicators": {
+    "target_uhc_index": "SH_UHC_SCI",
+    "gdp_per_capita": "NY.GDP.PCAP.CD",
+    "health_expenditure": "SH.XPD.CHEX.GD.ZS",
+    "life_expectancy": "SP.DYN.LE00.IN",
+    "urban_population": "SP.URB.TOTL.IN.ZS",
+    "hospital_beds": "SH.MED.BEDS.ZS",
+    "population": "SP.POP.TOTL"
+  }
+}

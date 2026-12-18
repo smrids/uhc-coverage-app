@@ -1,0 +1,274 @@
+{
+  "SH_UHC_SCI": {
+    "curated": {
+      "code": "SH_UHC_SCI",
+      "label": "UHC service coverage index",
+      "unit": "index points (0\u2013100)",
+      "definition": "Composite index of coverage of essential health services, built from 14 tracer indicators across four domains.",
+      "role": "target",
+      "source": "World Bank WDI; WHO Universal Health Coverage Dataset",
+      "source_url": "https://data.worldbank.org/indicator/SH_UHC_SCI",
+      "who_url": "https://www.who.int/data/gho/data/themes/topics/service-coverage"
+    },
+    "world_bank_api": [
+      {
+        "page": 1,
+        "pages": 1,
+        "per_page": "50",
+        "total": 1
+      },
+      [
+        {
+          "id": "SH_UHC_SCI",
+          "name": "UHC service coverage index",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "A composite index representing coverage of essential health services based on 14 tracer indicators in the areas of reproductive, maternal, newborn and child health, infectious diseases, noncommunicable diseases and service capacity and access. It is presented on a scale of 0 to 100 index points.",
+          "sourceOrganization": "Universal Health Coverage Dataset, World Health Organization (WHO), uri: https://www.who.int/data/gho/data/indicators/indicator-details/GHO/uhc-index-of-service-coverage",
+          "topics": [
+            {}
+          ]
+        }
+      ]
+    ]
+  },
+  "NY.GDP.PCAP.CD": {
+    "curated": {
+      "code": "NY.GDP.PCAP.CD",
+      "label": "GDP per capita (current US$)",
+      "unit": "current US dollars",
+      "definition": "Gross domestic product divided by midyear population.",
+      "role": "feature",
+      "source": "World Bank WDI",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+    },
+    "world_bank_api": [
+      {
+        "page": 1,
+        "pages": 1,
+        "per_page": "50",
+        "total": 1
+      },
+      [
+        {
+          "id": "NY.GDP.PCAP.CD",
+          "name": "GDP per capita (current US$)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. The core indicator has been divided by the general population to achieve a per capita estimate.This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.",
+          "sourceOrganization": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+          "topics": [
+            {
+              "id": "3",
+              "value": "Economy & Growth"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "SH.XPD.CHEX.GD.ZS": {
+    "curated": {
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "label": "Current health expenditure (% of GDP)",
+      "unit": "% of GDP",
+      "definition": "Current health expenditure expressed as a share of GDP.",
+      "role": "feature",
+      "source": "World Bank WDI",
+      "source_url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS"
+    },
+    "world_bank_api": [
+      {
+        "page": 1,
+        "pages": 1,
+        "per_page": "50",
+        "total": 1
+      },
+      [
+        {
+          "id": "SH.XPD.CHEX.GD.ZS",
+          "name": "Current health expenditure (% of GDP)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Level of current health expenditure expressed as a percentage of GDP.  Estimates of current health expenditures include healthcare goods and services consumed during each year. This indicator does not include capital health expenditures such as buildings, machinery, IT and stocks of vaccines for emergency or outbreaks.",
+          "sourceOrganization": "Global Health Expenditure Database, updated December 12th, 2025, World Health Organization (WHO), uri: https://apps.who.int/nha/database",
+          "topics": [
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "SP.DYN.LE00.IN": {
+    "curated": {
+      "code": "SP.DYN.LE00.IN",
+      "label": "Life expectancy at birth, total",
+      "unit": "years",
+      "definition": "Expected years of life at birth under current mortality patterns.",
+      "role": "feature",
+      "source": "World Bank WDI",
+      "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+    },
+    "world_bank_api": [
+      {
+        "page": 1,
+        "pages": 1,
+        "per_page": "50",
+        "total": 1
+      },
+      [
+        {
+          "id": "SP.DYN.LE00.IN",
+          "name": "Life expectancy at birth, total (years)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.",
+          "sourceOrganization": "World Population Prospects, United Nations (UN), uri: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics.",
+          "topics": [
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "SP.URB.TOTL.IN.ZS": {
+    "curated": {
+      "code": "SP.URB.TOTL.IN.ZS",
+      "label": "Urban population",
+      "unit": "% of total population",
+      "definition": "People living in urban areas as a share of total population.",
+      "role": "feature",
+      "source": "World Bank WDI",
+      "source_url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS"
+    },
+    "world_bank_api": [
+      {
+        "page": 1,
+        "pages": 1,
+        "per_page": "50",
+        "total": 1
+      },
+      [
+        {
+          "id": "SP.URB.TOTL.IN.ZS",
+          "name": "Urban population (% of total population)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Urban population refers to people living in urban areas as defined by national statistical offices. The data are collected and smoothed by United Nations Population Division.",
+          "sourceOrganization": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division",
+          "topics": [
+            {
+              "id": "19",
+              "value": "Climate Change"
+            },
+            {
+              "id": "16",
+              "value": "Urban Development "
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "SH.MED.BEDS.ZS": {
+    "curated": {
+      "code": "SH.MED.BEDS.ZS",
+      "label": "Hospital beds",
+      "unit": "beds per 1,000 people",
+      "definition": "Hospital beds available in public and private hospitals per 1,000 people.",
+      "role": "feature",
+      "source": "World Bank WDI",
+      "source_url": "https://data.worldbank.org/indicator/SH.MED.BEDS.ZS"
+    },
+    "world_bank_api": [
+      {
+        "page": 1,
+        "pages": 1,
+        "per_page": "50",
+        "total": 1
+      },
+      [
+        {
+          "id": "SH.MED.BEDS.ZS",
+          "name": "Hospital beds (per 1,000 people)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Hospital beds include inpatient beds available in public, private, general, and specialized hospitals and rehabilitation centers. In most cases beds for both acute and chronic care are included.",
+          "sourceOrganization": "WHO data, supplemented by country data, World Health Organization (WHO)",
+          "topics": [
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "SP.POP.TOTL": {
+    "curated": {
+      "code": "SP.POP.TOTL",
+      "label": "Population, total",
+      "unit": "people",
+      "definition": "Total population based on the de facto definition.",
+      "role": "feature",
+      "source": "World Bank WDI",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+    },
+    "world_bank_api": [
+      {
+        "page": 1,
+        "pages": 1,
+        "per_page": "50",
+        "total": 1
+      },
+      [
+        {
+          "id": "SP.POP.TOTL",
+          "name": "Population, total",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "sourceOrganization": "World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), uri: https://unstats.un.org/home/nso_sites/, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report (various years), United Nations (UN), uri: https://unstats.un.org, publisher: UN Statistics Division",
+          "topics": [
+            {
+              "id": "19",
+              "value": "Climate Change"
+            },
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    ]
+  }
+}
