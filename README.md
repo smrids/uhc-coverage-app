@@ -1,6 +1,7 @@
 # Global Health Systems AI: predicting UHC service coverage
 
 **Video demo (under 2 minutes):** [ADD YOUR VIDEO LINK HERE](ADD_LINK)
+**Live app:** https://uhc-coverage.streamlit.app (code: https://github.com/smrids/uhc-coverage-app)
 
 A Streamlit app that estimates a country's **Universal Health Coverage (UHC) service coverage index** (0–100, WHO/World Bank) from six country indicators: GDP per capita, population, life expectancy, health spending (% of GDP), urban population (%) and hospital beds per 1,000. I trained and compared three machine-learning models (Ridge regression, random forest and gradient boosting) on 4,632 country-years (193 countries, 2000–2023).
 
